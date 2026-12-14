@@ -6,6 +6,8 @@ AAAI 2027
 
 **[Extended version (PDF)](extended.pdf)**: the paper with Appendices A–E.
 
+**Code**: coming soon.
+
 ## Citation
 
 ```bibtex
